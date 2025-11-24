@@ -1,0 +1,15 @@
+{
+  "model": "YOLO11s",
+  "weights": "/kaggle/working/Task2_KidneyStone_Detection_YOLO/runs/Final-YOLO11s_bs16_ep502/weights/best.pt",
+  "metrics": {
+    "mAP": 0.33396211361560574,
+    "mAP50": 0.7785915388394118,
+    "mAP50-95": 0.33396211361560574,
+    "Precision": 0.8367817781117414,
+    "Recall": 0.7414097971590241,
+    "F1": 0,
+    "FPS": 0
+  },
+  "preds_json": null,
+  "val_results_raw_type": "<class 'ultralytics.utils.metrics.DetMetrics'>"
+}

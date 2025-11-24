@@ -1,0 +1,19 @@
+# 📝 Hyperparameters
+
+# Define Basics
+BATCH_SIZE = 16 # OR 32 [BATCH_SIZE = 16 is more logical and practical!]
+INITIAL_EPOCH = 10
+FINAL_EPOCH = 50
+
+# Define Optimizer defaults
+LR = 1e-3   # For AdamW or SGD
+WEIGHT_DECAY = 1e-4
+
+# Define Resize sizes (YOLO & SSD)
+IMG_SIZE_YOLO = 640
+IMG_SIZE_SSD  = 300
+
+
+# Define Normalization mean/std for consistency with ImageNet
+mean = (0.485, 0.456, 0.406)
+std  = (0.229, 0.224, 0.225)

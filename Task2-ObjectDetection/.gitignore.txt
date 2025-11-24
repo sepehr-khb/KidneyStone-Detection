@@ -1,0 +1,74 @@
+
+```gitignore
+
+# Ignore data and models (large files)
+data/
+models/
+
+# data
+data/
+datasets/
+pseudo_labels/
+
+# models
+*.pt
+*.onnx
+*.engine
+*.trt
+
+# notebooks checkpoints
+.ipynb_checkpoints/
+
+# system files
+.DS_Store
+*.zip
+
+---
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.swp
+
+# Virtual environments
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
+
+# Data & datasets
+data/
+*.zip
+*.tar
+*.tar.gz
+
+# YOLO + PyTorch
+runs/
+weights/
+*.pt
+*.onnx
+*.engine
+*.mlmodel
+*.torchscript
+
+# Results and outputs
+*.csv
+*.json
+results/predictions/
+results/metrics/
+
+# IDE
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db

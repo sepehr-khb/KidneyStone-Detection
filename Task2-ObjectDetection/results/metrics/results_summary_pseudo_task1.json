@@ -1,0 +1,9 @@
+{
+  "pseudo_images": 77,
+  "pseudo_annotations": 132,
+  "labels_written": 77,
+  "yolo_sources": [
+    "yolo_preds_task1_yolo11s.json",
+    "yolo_preds_task1_yolov8n.json"
+  ]
+}

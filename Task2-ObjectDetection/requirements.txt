@@ -1,0 +1,12 @@
+ultralytics==8.0.118
+torch>=1.13.0
+opencv-python
+pandas
+numpy
+matplotlib
+seaborn
+tqdm
+albumentations
+pycocotools
+roboflow
+pyyaml

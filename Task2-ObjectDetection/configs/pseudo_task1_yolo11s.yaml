@@ -1,0 +1,7 @@
+# Auto-generated
+path: /kaggle/working/Task2_KidneyStone_Detection_YOLO/data/pseudo_task1
+train: images
+val: images
+test: images
+nc: 1
+names: ['stone']

@@ -99,13 +99,13 @@ This project was initially inspired by the IMT Kidney Stone Challenge:
 
 # 📚 License
 
-MIT License (or your choice)
+MIT License
 
 ---
 
 # 📄 Citation
 
-If you use this project, please cite the original YOLO papers and IMT challenge.
+If you use this project, please cite the original YOLO papers.
 
 ---
 
